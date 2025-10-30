@@ -1,0 +1,134 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo e fonte gótica */
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #000000, #2b0000);
+    color: #f5f5f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+/* Container principal */
+.container {
+    background: rgba(20, 0, 0, 0.85);
+    border: 2px solid #8b0000;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #a30000;
+    padding: 30px;
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    animation: fadeIn 1s ease-out;
+}
+
+/* Título */
+h1 {
+    font-size: 2.8rem;
+    color: #b30000;
+    text-shadow: 0 0 10px #ff0000;
+    margin-bottom: 10px;
+    font-family: 'Cinzel Decorative', serif;
+    letter-spacing: 2px;
+}
+
+/* Subtítulos e informações */
+h3, h4, h5 {
+    color: #e6b800;
+    margin-bottom: 15px;
+}
+
+/* Questão */
+h4 strong {
+    color: #ff0000;
+    text-transform: uppercase;
+}
+
+/* Alternativas */
+div h3 {
+    background-color: #1a0000;
+    color: #f5f5f5;
+    border: 1px solid #660000;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px 0;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+div h3:hover {
+    background-color: #b30000;
+    transform: scale(1.05);
+}
+
+/* Botão */
+.btn, .btn-secondary {
+    background-color: #b30000;
+    color: #fff;
+    font-size: 1.1rem;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 20px;
+}
+
+.btn:hover, .btn-secondary:hover {
+    background-color: #ff0000;
+    transform: scale(1.05);
+}
+
+/* Link desistir */
+a {
+    color: #e6b800;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    display: inline-block;
+}
+
+a:hover {
+    color: #ff0000;
+}
+
+/* Resultado final */
+.result-container {
+    background: rgba(30, 0, 0, 0.9);
+    border: 2px solid #8b0000;
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 0 20px #a30000;
+}
+
+.result-container h3 {
+    color: #e6b800;
+}
+
+.result-value {
+    color: #ff0000;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+/* Animação */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
